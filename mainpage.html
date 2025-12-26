@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurastra Metal - Premium Kitchen Utensils</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo-container">
+            <div class="logo">
+            <img src="logo.jpeg" alt="">
+            </div>
+            <div class="brand-name">Saurastra Metal</div>
+        </div>
+
+        <!-- Big Search Bar -->
+        <div class="search-container">
+            <div class="big-search-bar">
+                <input type="text" placeholder="Search for products..." />
+                <button>Search</button>
+            </div>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- Cart Icon -->
+         <a href="cart.html">
+        <div class="cart-container">
+            <span class="cart-icon" onclick="toggleCart()"> 🛒 </span>
+            <div class="cart" id="cart">
+                <h2>Cart</h2>
+            </div>
+        </div>
+    </a>
+    </header>
+
+
+    <!-- Product Categories -->
+    <section id="categories" class="categories">
+        <h2>Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category">
+                <img src="Cookware.webp" alt="Cookware" height="200">
+                <p>Cookware</p>
+            </div>
+            <div class="category">
+                <img src="appliences.png" alt="Kitchen Appliances" height="200">
+                <p>Kitchen Appliances</p>
+            </div>
+            <div class="category">
+                <img src="Storage-Containers.jpg" alt="Kitchen Appliances" height="200">
+                <p>Storage Containers</p>
+            </div>
+            <div class="category">
+                <img src="Cutlery&Tableware.jpg" alt="Kitchen Appliances" height="200">
+                <p>Cutlery & Tableware</p>
+            </div>
+            <div class="category">
+                <img src="KitchenTools&Accessories.webp" alt="Kitchen Appliances" height="200">
+                <p>Kitchen Tools & Accessories</p>
+            </div>
+            <div class="category">
+                <img src="Drinkware.webp" alt="Kitchen Appliances" height="200">
+                <p>Drinkware</p>
+            </div>
+            <div class="category">
+                <img src="Serveware.jpg" alt="Kitchen Appliances" height="200">
+                <p>Serveware</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5fff0;
+            text-align: center;
+        }
+        .category {
+            margin: 20px 0;
+        }
+        .category h2 {
+            background-color:  #f91781;;
+            color: white;
+            padding: 10px;
+            display: inline-block;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+        }
+        .product {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .product img {
+            width: 250px;
+            height: 250px;
+            object-fit: contain;
+        }
+        .product h3 {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        .product p {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .product button {
+            background-color:  #f91781;;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+        .product button:hover {
+            background-color:  #880c46;;
+        }
+        .product {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin: 10px;
+            display: inline-block;
+        }
+        .cart-container {
+            position: relative;
+            display: inline-block;
+        }
+        .cart {
+            display: none;
+            position: absolute;
+            right: 0;
+            background: #f5e1e1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            width: 200px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin-top: 20px;
+            border-top: 2px solid black;
+            padding-top: 10px;
+        }
+        .cart-container {
+            position: relative;
+            display: inline-block;
+        }
+        .cart-icon {
+            font-size: 24px;
+            cursor: pointer;
+            color: black; /* Black Cart Icon */
+        }
+        .cart ul {
+            list-style-type: none;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Kitchen Essentials Store</h1>
+    
+    <!-- Cookware -->
+    <section id="products" class="products">
+    <div class="category">
+        <h2>Cookware</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="ICL50_cooker ind 2250.webp" alt="Pressure Cooker">
+                <h3>Pressure Cooker</h3>
+                <p>Rs 400</p>
+                <a href="payment_index.html"><button>Buy Now</button></a>
+                <button>More Details</button>
+                <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="cooking pan.webp" alt="Non-stick Pan">
+                <h3>Non-stick Pan</h3>
+                <p>Rs 29.99</p>
+                <a href="payment_index.html"><button>Buy Now</button></a>                
+                <button>More Details</button>
+                <button onclick="addToCart('Non-stick Pan', 400)">Add to Cart</button>
+
+            </div>
+            <!-- <div class="product">
+                <img src="frying_pan.jpg" alt="Frying Pan">
+                <h3>Frying Pan</h3>
+                <p>$24.99</p>
+                <a href="payment_index.html"><button>Buy Now</button></a>  
+                <button>More Details</button>
+            </div>
+            <div class="product">
+                <img src="tawa.jpg" alt="Tawa (Griddle)">
+                <h3>Tawa (Griddle)</h3>
+                <p>$19.99</p>
+                <a href="payment_index.html"><button>Buy Now</button></a>  
+                <button>More Details</button>
+            </div> -->
+            <div class="product">
+                <img src="prestige omega kadri 3.25 __1850.jpg" alt="Kadhai">
+                <h3>Kadhai (Wok)</h3>
+                <p>Rs 19.99</p>
+                <a href="payment_index.html"><button>Buy Now</button></a>                  
+                <button>More Details</button>
+                <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+                
+            </div>
+            <div class="product">
+                <img src="steel sauspan _jpg.jpg" alt="Saucepan">
+                <h3>Saucepan</h3>
+                <p>Rs 19.99</p>
+                <a href="payment_index.html"><button>Buy Now</button></a>                  
+                <button>More Details</button>
+                <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+            </div>
+            <div class="product">
+                <img src="milton caseroll Orchid_1000_Blue_676.webp" alt="Casserole">
+                <h3>Casserole</h3>
+                <p>Rs 19.99</p>
+                <a href="payment_index.html"><button>Buy Now</button></a>                  
+                <button>More Details</button>
+                <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+            </div>
+        </div>
+    </div>
+
+
+         <!-- Kitchen Appliances -->
+    <section id="kitchen-appliances" class="category">
+    <h2>Kitchen Appliances</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="mixer-grinder.jpg" alt="Mixer Grinder">
+            <h3>Mixer Grinder</h3>
+            <p>Rs 500</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+        </div>
+        <div class="product">
+            <img src="juicer.webp" alt="Juicer">
+            <h3>Juicer</h3>
+            <p>Rs 49.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+        </div>
+        <div class="product">
+            <img src="hand-blender.jpg" alt="Hand Blender">
+            <h3>Hand Blender</h3>
+            <p>Rs 39.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+        </div>
+        <div class="product">
+            <img src="induction-cooktop.jpeg" alt="Induction Cooktop">
+            <h3>Induction Cooktop</h3>
+            <p>Rs 79.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+        </div>
+        <div class="product">
+            <img src="Toaster.jpg" alt="Induction Cooktop">
+            <h3>Toaster</h3>
+            <p>RS 79.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+        </div>
+        <div class="product">
+            <img src="Electric-Kettle.jpg" alt="Induction Cooktop">
+            <h3>Electric Kettle</h3>
+            <p>Rs 79.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Pressure Cooker', 400)">Add to Cart</button>
+
+        </div>
+    </div>
+</section>
+<!-- Storage Containers & Organizers -->
+<section id="storage-containers" class="category">
+    <h2>Storage Containers & Organizers</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="steel-containers.jpg" alt="Steel Containers">
+            <h3>Steel Containers</h3>
+            <p>Rs 19.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Steel Containers', 19.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="plastic-containers.webp" alt="Plastic Containers">
+            <h3>Plastic Containers</h3>
+            <p>Rs 14.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <a href="plastic .html"><button>More Details</button></a>
+            <button onclick="addToCart('Plastic Containers', 14.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="Lunch-Boxes.jpg" alt="Lunch Boxes">
+            <h3>Lunch Boxes</h3>
+            <p>Rs 24.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <a href="lunch.html"><button>More Details</button></a>
+            <button onclick="addToCart('Lunch Boxes', 24.99)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- Cutlery & Tableware -->
+<section id="cutlery" class="category">
+    <h2>Cutlery & Tableware</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="spoons.webp" alt="Spoons">
+            <h3>Spoons</h3>
+            <p>Rs 9.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Spoons', 9.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="forks-knives.jpg" alt="Forks & Knives">
+            <h3>Forks & Knives</h3>
+            <p>Rs 12.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Forks & Knives', 12.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="dinnersets.jpg" alt="Dinner Sets">
+            <h3>Dinner Sets</h3>
+            <p>Rs 49.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Dinner Sets', 49.99)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- Kitchen Tools & Accessories -->
+<section id="kitchen-tools" class="category">
+    <h2>Kitchen Tools & Accessories</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="peelers.jpg" alt="Peelers">
+            <h3>Peelers</h3>
+            <p>Rs 4.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Peelers', 4.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="graters.webp" alt="Graters">
+            <h3>Graters</h3>
+            <p>Rs 6.99</p>
+            <button>Buy Now</button>
+            <button>More Details</button>
+            <button onclick="addToCart('Graters', 6.99)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- Drinkware -->
+<section id="drinkware" class="category">
+    <h2>Drinkware</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="mugs-cups.jpg" alt="Mugs & Cups">
+            <h3>Mugs & Cups</h3>
+            <p>Rs 10.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Mugs & Cups', 10.99)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- Serveware Section -->
+<section class="category">
+    <h2>Serveware</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="casseroles.jpg" alt="Casseroles">
+            <h3>Casseroles (Hot Cases)</h3>
+            <p>Rs 24.99</p>
+            <a href="payment_index.html"><button>Buy Now</button></a>              
+            <button>More Details</button>
+            <button onclick="addToCart('Casseroles', 24.99)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<script>
+function addToCart(productName, price) {
+    alert(productName + " added to cart! Price: Rs " + price);
+}
+</script>
+
+</section>
+</section>
+    <section id="contact">
+        <div class="contact container">
+            <div class="map">
+                <h3>Reach Us</h3>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3678.813594849052!2d86.1935025!3d22.772298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f5e3b33e0ac055%3A0xde1b79ab0b9322f5!2sSaurastra%20metal!5e0!3m2!1sen!2sin!4v1742225725623!5m2!1sen!2sin" 
+                    width="0.8" height="0.6" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+            <img src="logo.jpeg" alt="" height="200">
+            <p>Your one-stop shop for premium kitchen tools & appliances.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                
+                    <a href="#">Home</a></li> <br>
+                    <a href="#products">Shop</a></li><br>
+                    <a href="#categories">Categories</a></li><br>
+                    <a href="#contact">Contact</a></li>
+                
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: support@saurastrametal.com</p>
+                <p>Phone: +91 1234567890</p>
+                <p>Address: 123 Kitchen Street, Food City</p>
+            </div>
+            <div class="footer-content">
+                <p>Follow us on:</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram Logo"> Instagram
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://twitter.com/" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter Logo"> Twitter
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook Logo"> Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2025 Saurastra Metal | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
